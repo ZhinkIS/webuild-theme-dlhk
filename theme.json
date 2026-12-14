@@ -43,6 +43,7 @@
             "organization_structure",
             "faq",
             "profile_video",
+            "website_profile",
             "single_highlight",
             "documents",
             "document_reference",
@@ -156,6 +157,18 @@
             }
         },
         "faq": {
+            "configuration_key": "layout_orientation",
+            "default": "vertical",
+            "options": {
+                "vertical": {
+                    "label": "Vertikal"
+                },
+                "horizontal": {
+                    "label": "Horizontal"
+                }
+            }
+        },
+        "website_profile": {
             "configuration_key": "layout_orientation",
             "default": "vertical",
             "options": {
