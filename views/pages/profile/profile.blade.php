@@ -114,7 +114,6 @@
                 @endif
 
                 <div class="min-w-0 flex-1 space-y-1">
-                    <p class="text-xs font-semibold uppercase tracking-wider text-primary">Profil Website Resmi</p>
                     <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">{{ $profileData['display_name'] }}</h2>
                     @if(!empty($profileData['organization_name']) && $profileData['organization_name'] !== $profileData['display_name'])
                         <p class="text-base font-semibold text-slate-700">{{ $profileData['organization_name'] }}</p>
